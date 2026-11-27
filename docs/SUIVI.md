@@ -5,9 +5,9 @@
 | Lot | Contenu | État |
 |---|---|---|
 | 1 | Correctif : fin des tâches déléguées avec `SubagentHandback` — les intérimaires restent « au travail » après avoir rendu leur rapport | Validé, commité, publié (0.8.3) |
-| 2 | Agents de la configuration globale (plugins activés, `~/.claude/agents`) : espace « Agents globaux » permanent dans la salle | Validé, commité, tag `v0.9.0` local ; push en attente |
-| 3 | Session imposée par l'hôte (`follow`) : Digiworks IDE fait suivre la conversation qu'il affiche ; sans hôte, rien ne change | Validé, commité (sans push) |
-| 4 | Capsule « modèle · effort » sous les engrenages d'un agent en travail ; légende du gyrophare remise dans Digiworks IDE | Validé, commité, tag `v0.10.0` local ; push en attente |
+| 2 | Agents de la configuration globale (plugins activés, `~/.claude/agents`) : espace « Agents globaux » permanent dans la salle | Validé, commité, publié (`v0.9.0`) |
+| 3 | Session imposée par l'hôte (`follow`) : Digiworks IDE fait suivre la conversation qu'il affiche ; sans hôte, rien ne change | Validé, commité, publié |
+| 4 | Capsule « modèle · effort » sous les engrenages d'un agent en travail ; légende du gyrophare remise dans Digiworks IDE | Validé, commité, publié (`v0.10.0`) |
 
 ## Lot 1 — Fin des tâches déléguées
 
@@ -93,7 +93,9 @@ Choix du cadrage : format `sonnet-5.5 · medium`, capsule seulement quand les en
 
 ## Prochaine action
 
-Pousser depuis un terminal avec identifiants GitHub : `git push origin main v0.9.0 v0.10.0` (pas d'identifiants dans la session). Puis, côté utilisateur : installer `crew-view-0.10.0.vsix`, et reconstruire digiworks-ide (`npm run install:windows` dans `~/DEV/digiworks-ide`) pour la capsule et la légende.
+Côté utilisateur : installer `crew-view-0.10.0.vsix` (ou celui de la release GitHub), puis reconstruire digiworks-ide (`npm run install:windows` dans `~/DEV/digiworks-ide`) pour la capsule et la légende. Prochain lot : à définir.
+
+Publication : `origin` pointe vers `git@github.com-personal:florentgallou-dev/CrewView.git` (alias SSH du compte perso) ; la session n'a pas accès à cette clé, le push se fait depuis un terminal.
 
 ## Points en attente
 
@@ -111,3 +113,4 @@ Pousser depuis un terminal avec identifiants GitHub : `git push origin main v0.9
 - 2026-11-26 — Lot 3 validé avec le lot 12 de digiworks-ide ; commit local.
 - 2026-11-27 — Lot 4 réalisé : capsule « modèle · effort » sous les engrenages ; légende remise dans Digiworks IDE ; version 0.10.0.
 - 2026-11-27 — Lot 4 validé : décision 0002 ; commit et tag `v0.10.0` locaux.
+- 2026-11-27 — `origin` passé en SSH (alias `github.com-personal`), identité du dépôt sur le compte perso ; commits des lots 3 et 4 réécrits à ce nom, puis `main`, `v0.9.0` et `v0.10.0` poussés.
